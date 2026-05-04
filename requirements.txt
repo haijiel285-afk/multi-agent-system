@@ -1,1 +1,2 @@
-# 仅标准库
+requests
+asyncio

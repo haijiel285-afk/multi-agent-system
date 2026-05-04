@@ -1,2 +1,1 @@
-# Multi-Agent Collaborative System
-MVP 示例
+# Multi-Agent System MVP
